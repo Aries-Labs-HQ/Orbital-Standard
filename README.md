@@ -24,6 +24,7 @@ Three live Alkanes collections answer the same attributes opcode with three diff
 | [`profiles/ordinals-backed.md`](profiles/ordinals-backed.md), [`profiles/static-onchain-bytes.md`](profiles/static-onchain-bytes.md) | Placeholders |
 | [`proposals/`](proposals/) | Larger changes under discussion |
 | [`examples/`](examples/) | Chain answers from the reference implementation, verbatim, with how they were read |
+| [`notes/wallet-covers.md`](notes/wallet-covers.md) | Informative, not part of the standard: how a collection cover came to show in the UniSat wallet |
 
 **Reference implementation: Aries Orbitals**, Aries Labs' own collection: parent `2:98433` on Bitcoin mainnet, deployed at block 968,677, symbol `ARIESORB`. 3,000 pieces. 3,000 offered in the public round — minted out. Each piece is its own supply-1 alkane, created from the template `4:333333` in the transaction that minted it. The document was written from that contract's shipped views and is re-measured against it; where the two disagree, the document moves to the chain.
 
@@ -82,6 +83,8 @@ Read STANDARD §4 and §7, then the profile the collection names. A conforming p
 ## For collection authors
 
 Read STANDARD §2 first, then pick the profile that matches how your art is made. Ship the §4 document, the stable-keyed attributes array and the membership oracle; meet your profile's MUSTs; then fill in STANDARD §11's table and your profile's table for your collection, and every reader that consumes this proposal consumes your collection. If no profile fits, propose one.
+
+Before you open your mint, read [Getting a collection cover to show in UniSat](notes/wallet-covers.md). It is what we observed, not a guarantee, and it has to be done with the first piece.
 
 ## Contributing
 

@@ -2,6 +2,11 @@
 
 All accepted and declined changes, with reasons. Newest first.
 
+## Unreleased — a note on wallet covers
+An informative note for collection authors. No requirement is added and no collection's conformance changes. The DRAFT label stays.
+- **`notes/wallet-covers.md`:** what Aries Labs observed about when UniSat's wallet shows a collection's cover, the steps drawn from HonorAries, where it does, and two collections where it does not. Reason: a collection can answer its cover (§12) and still appear without one in a wallet, and the step that worked belongs before the mint opens. It is a note and not a rule because UniSat does not document the behaviour.
+- **`README.md`:** one table row and one sentence that point to it. `STANDARD.md`, `profiles/` and `examples/` are byte-identical.
+
 ## v0.4.0 — nesting (registry → collection → piece) + the collection cover
 A new core section, STANDARD §12 Nesting, names three levels and groups collections under a registry by the same two views a collection answers about its pieces. It is a proposal written ahead of an implementation; nothing in it is measured. The DRAFT label stays.
 - **Level 0, piece:** unchanged from v0.3.0 (`998`, `999`, `1000`, `1001`, `1002`).
